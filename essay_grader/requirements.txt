@@ -1,0 +1,7 @@
+pandas
+spacy
+sentence-transformers
+scikit-learn
+streamlit
+google-genai
+ollama
